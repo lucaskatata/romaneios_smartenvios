@@ -1,11 +1,20 @@
 [project]
-name = "romaneios"
-version = "0.1.0"
-description = "Add your description here"
+name = "romaneios-smartenvios"
+version = "0.2.0"
+description = "Relatório de romaneios da SmartEnvios em Streamlit"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "ipykernel>=7.2.0",
     "pandas>=2.3.3",
     "streamlit>=1.55.0",
 ]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
